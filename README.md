@@ -30,7 +30,7 @@ Jeden Morgen wählt Claude Meldungen aus 59 Quellen aus, schreibt sie nur aus de
 
 <img src="bilder/lagebild.jpg" alt="Lagebild: Startbildschirm einer Folge" width="100%">
 
-[Demo-Folge ansehen](https://nilsvonchossy-arch.github.io/Lagebild/) · [Zum Repo](https://github.com/nilsvonchossy-arch/Lagebild)
+[Zum Repo](https://github.com/nilsvonchossy-arch/Lagebild)
 
 ---
 
